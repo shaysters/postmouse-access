@@ -7,7 +7,7 @@ It works with NVDA, JAWS and other Windows screen readers, and falls back to Win
 You can play the whole story, from the post office to the ending, and there's a guided route to every stamp. The mod is new, and controller support hasn't been tried with a real controller yet, so if something goes wrong, please say so on the Discord.
 
 - Join the Discord to chat, get help or report problems: <https://discord.gg/KNDXhztGGK>
-- Support shaysters on Ko-fi: <https://ko-fi.com/shaysters>
+- Support shaysters on Patreon: <https://patreon.com/ShayMods626>
 
 ## Requirements
 
