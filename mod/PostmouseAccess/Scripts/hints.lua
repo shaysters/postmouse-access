@@ -76,7 +76,7 @@ local STEPS = {
     check = function(m) return m == "BP_Waymarker3" end,
     hints = {
       "The crane now makes a bridge across the river. At its far end, Postmouse asks whether to head back to the post office. That finishes the first letter, so go and tell Pablo the way is clear first.",
-      "Press ] until you hear people, pick Pablo, and press g. The way from the crane takes one sprint jump down onto the bridge. When the mod says e: talk to Pablo, press e. After that, press ] until you hear goals, then g, and the guide leads you over the bridge. If you answered no at the far end, walk back a few steps and come again: Postmouse asks once more.",
+      "Press ] until you hear people, pick Pablo, and press g. The way from the crane takes one sprint jump down onto the bridge. When the mod says e: talk to Pablo, press e. After that, press ] until you hear goals, then g, and the guide leads you over the bridge. When Postmouse asks about heading back, the answer starts on No: press right arrow to hear Yes, then e. If you answered no, press e there to hear the question again.",
     },
   },
   {

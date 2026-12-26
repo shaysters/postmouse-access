@@ -174,6 +174,8 @@ local function rules()
       "the stick forward goes up, back goes down, left and right go sideways, and " .. n("X") .. " lets go" },
     { "w goes up, s down, a and d sideways", "the stick forward goes up, back down, left and right sideways" },
     { "try a or d", "try the stick left or right" },
+    { "with the arrow keys, then", "with left and right on the d-pad, then" },
+    { "press right arrow to hear Yes", "press right on the d-pad to hear Yes" },
     { "with the left arrow", "with left on the d-pad" },
     { "Page Down", "Right on the d-pad" },
     -- Walking and running.

@@ -272,6 +272,11 @@ function World.active_markers()
       local l = World.location(World.player())
       if l and l.x < -3000 and l.y < 23000 then m.actor = marker("BP_Waymarker15_8") or m.actor end
     end
+    -- First letter: continuing a saved game with the bridge in place, the goal can
+    -- still be the crane's cab. The next one is the far end of the bridge.
+    if World.name(m.actor) == "BP_Waymarker13_6" and World.safe(function() return World.save_data().bBridgeInPlace end, false) == true then
+      m.actor = marker("BP_Waymarker3") or m.actor
+    end
     -- First letter: quit on the way from the tortoise by the river to Pablo, and
     -- the game goes back to the tortoise. The drop beside the tortoise is too
     -- high to get back up. Pablo talks all the same, so he is the goal.

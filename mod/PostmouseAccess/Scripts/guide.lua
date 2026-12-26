@@ -1118,6 +1118,18 @@ local function by_question(feet)
   end, false)
 end
 
+-- What to do there. Never talked to Pablo: only a thought, and no question comes.
+local function question_help(p)
+  local pablo = FindFirstOf("BP_NPC_Pablo_C")
+  if safe(function() return pablo.bTalkedToPablo end, nil) == false then
+    return "You can't go on here before Postmouse has talked to Pablo. Press ] until you hear people, pick Pablo, and press g."
+  end
+  local inside = safe(function() return FindFirstOf("BP_SelfTalk_EndOfLetter1_C").ConversationBounds:IsOverlappingActor(p) end, false)
+  return "You can't go on here until you answer yes to heading back. "
+    .. (inside and "Press e, and e again until you hear the question." or "Walk on until you hear the question.")
+    .. " It starts on No: press right arrow to hear Yes, then e."
+end
+
 -- At the dark woods without a light (third letter): the game lets nobody in
 -- before Pablo's firefly is out of its jar.
 local function by_dark(feet)
@@ -1509,7 +1521,7 @@ local function tick()
       stuckBest, stuckSince, jumpHinted = nil, nil, false
       stuckSince = os.clock() + 8
       stuckBest = flat
-      Speech.say("You can't go on here until you say yes to heading back. Walk back about 5 steps and come again: Postmouse asks once more.")
+      Speech.say(question_help(p))
     elseif os.clock() - stuckSince > 3 and not jumpHinted and wp.z > feet.z + 20 then
       -- Stuck below the next point: usually a rim or ledge you have to jump onto.
       jumpHinted = true

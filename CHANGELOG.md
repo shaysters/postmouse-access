@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.1
+
+- At the far end of the crane bridge, answering no to "Head back to the post office?" could leave the e key dead for talking to anyone, Pablo too, until you continued the game from the menu. That's fixed.
+- When the game asks you something, the mod now says how to answer: choose with the arrow keys, then e. Up and down work now too.
+- If you're held up at the far end of the bridge, the guide now tells you how to hear the question again and how to choose Yes.
+- With the bridge in place, the guide now finds a way from the crane's switch to Pablo and over the river. Falling into the water puts you back at that switch, and before, it said "No safe way found" there.
+- If you continue a saved game after turning the crane, the goal is the far end of the bridge, no longer the crane.
+
 ## 0.9.0
 
 The first public version.

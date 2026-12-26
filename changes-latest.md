@@ -1,14 +1,12 @@
-The first public version of Postmouse Access, a mod that makes Postmouse, the free puzzle platformer by Critters Collective, playable with a screen reader.
+Fixes for the end of the first letter, at the far end of the crane bridge.
 
-To install, close the game, run **PostmouseAccessInstaller.exe** and choose Install. It finds your Steam copy by itself, and asks whether your keyboard has Page Up and Page Down. The full guide, with every key, is in the README on the GitHub page, and is also put in the game folder as PostmouseAccess-README.md.
+- Answering no to "Head back to the post office?" could leave the e key dead for talking to anyone until you continued the game from the menu. That's fixed.
+- When the game asks you something, the mod now says how to answer: choose with the arrow keys, then e. Up and down work now too.
+- If you're held up there, the guide tells you how to hear the question again and how to choose Yes.
+- After falling into the water with the bridge in place, the guide now finds a way from the crane's switch to Pablo and over the river.
+- If you continue a saved game after turning the crane, the goal is the far end of the bridge, no longer the crane.
 
-- Reads menus, dialogue, subtitles, tasks and the stamp album, and describes the cutscenes, characters, stamp pictures and 44 places.
-- A scanner tells you what's around you, and a guide leads you there with sound and speech. The whole story and all 12 stamps have routes that were tested in the game.
-- Auto-walk (Shift+g) lets Postmouse walk the guide's route by himself.
-- The puzzles are spoken, and the cat chase can be played by ear.
-- Works with a keyboard or a controller. Controller support hasn't been tried with a real controller yet.
-
-It's new, so if you get stuck or something sounds wrong, please tell us on the Discord.
+To update, close the game and run **PostmouseAccessInstaller.exe** again. Your save and settings stay as they are.
 
 - Join the Discord to chat, get help or report problems: <https://discord.gg/KNDXhztGGK>
 - Support shaysters on Ko-fi: <https://ko-fi.com/shaysters>

@@ -1,5 +1,5 @@
 -- Postmouse Access: screen reader support for Postmouse (UE 4.26, UE4SS).
-local VERSION = "0.9.0"
+local VERSION = "0.9.1"
 
 local function mod_dir()
   local src = debug.getinfo(1, "S").source:gsub("^@", "")
@@ -229,10 +229,10 @@ local function right()
   if Menu.change_combo(1) then return end
   if in_world() and not Settings.change(1) then turn(45) end
 end
-bind(Key.LEFT_ARROW, left)
-bind(Key.RIGHT_ARROW, right)
-bind(Key.DOWN_ARROW, function() if in_world() and not Settings.move(1) then turn(180) end end)
-bind(Key.UP_ARROW, function() if in_world() and not Settings.move(-1) then Scanner.say_facing() end end)
+bind(Key.LEFT_ARROW, function() Dialogue.choose(1) left() end)
+bind(Key.RIGHT_ARROW, function() Dialogue.choose(2) right() end)
+bind(Key.DOWN_ARROW, function() Dialogue.choose(2) if in_world() and not Settings.move(1) then turn(180) end end)
+bind(Key.UP_ARROW, function() Dialogue.choose(1) if in_world() and not Settings.move(-1) then Scanner.say_facing() end end)
 
 -- Scanner: Page Down / Page Up step through things, nearest first;
 -- ] and [ change category; slash turns you to face the selected thing; z is where am I.

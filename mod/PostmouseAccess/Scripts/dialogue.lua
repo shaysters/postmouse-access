@@ -93,9 +93,27 @@ local function settle(d)
   end)
 end
 
+-- The game takes e away while you talk and gives it back a second after. Not when e
+-- opened the question at the far end of the bridge: then e was dead for everybody,
+-- Pablo too, until the game was loaded again. So give it back here.
+local deadSince = nil
+local function give_e_back()
+  safe(function()
+    local p = require("world").player()
+    if not p or p.CanTalkToNPC ~= false or p.bIsTalking == true or p.bIsInCutscene == true then deadSince = nil return end
+    local now = require("sched").now_ms()
+    deadSince = deadSince or now
+    if now - deadSince < 2000 then return end
+    deadSince = nil
+    p.CanTalkToNPC = true
+    Log("e for talking given back")
+  end)
+end
+
 local function poll()
   local d = widget()
   if not d then
+    give_e_back()
     if Dialogue.open then
       Dialogue.open = false; settled = false; lastKey = nil; lastFocus = nil
       local who = speakers
@@ -105,6 +123,7 @@ local function poll()
     return
   end
   Dialogue.open = true
+  deadSince = nil
   settle(d)
   local entry = safe(function() return d.CurrentNPCDialogue end, nil)
   if not entry then return end
@@ -126,6 +145,7 @@ local function poll()
       if r1 then choices[#choices + 1] = r1 end
       if r2 then choices[#choices + 1] = r2 end
       line = line .. " Answers: " .. table.concat(choices, ", or ") .. "."
+      if r1 and r2 then line = line .. " Choose with the arrow keys, then e." end
     end
     Dialogue.line = line
     Log("dialogue: " .. line)
@@ -138,6 +158,18 @@ local function poll()
   elseif not i then
     lastFocus = nil
   end
+end
+
+-- An arrow key at a question: on to answer 1 or 2. The game itself only takes left
+-- and right (and a and d); up and down did nothing and said nothing.
+function Dialogue.choose(i)
+  if not Dialogue.open then return end
+  ExecuteInGameThread(function()
+    safe(function()
+      local d = widget()
+      if d and d.Answer_01:IsVisible() and d.Answer_02:IsVisible() then d[i == 1 and "Answer_01" or "Answer_02"]:SetFocus() end
+    end)
+  end)
 end
 
 function Dialogue.repeat_line()
