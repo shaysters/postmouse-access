@@ -1,0 +1,4 @@
+bridge/out/
+dist/
+third_party/
+*.zip

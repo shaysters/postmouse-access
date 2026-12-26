@@ -1,0 +1,185 @@
+{
+  "manifestVersion": 3,
+  "id": "postmouse-access",
+  "name": "Postmouse Access",
+  "description": "Screen reader and braille accessibility for Postmouse by Critters Collective. Reads menus, dialogue, subtitles and the stamp album, describes cutscenes, places and characters, lists what's around you, and guides you along tested routes with sound and speech, or walks them for you, so that the whole game can be played without sight.",
+  "authors": [
+    "Shaysters",
+    "Claude"
+  ],
+  "game": "postmouse",
+  "distributions": {
+    "steam": "supported"
+  },
+  "channels": {
+    "stable": {
+      "source": "release"
+    }
+  },
+  "install": [
+    {
+      "step": "ask",
+      "id": "keyboard",
+      "when": {
+        "not": {
+          "fileExists": "${gameDir}/PostMouse/Binaries/Win64/Mods/PostmouseAccess/settings.txt"
+        }
+      },
+      "prompt": "Which keyboard do you have? You can change this later in the mod's settings in the game (press o).",
+      "default": "full",
+      "choices": [
+        {
+          "value": "full",
+          "label": "Full keyboard: Page Down and Page Up go through what's around you"
+        },
+        {
+          "value": "small",
+          "label": "Small keyboard: period and comma go through what's around you, for keyboards without Page Up and Page Down"
+        }
+      ]
+    },
+    {
+      "step": "ask",
+      "id": "keyboardAgain",
+      "when": {
+        "fileExists": "${gameDir}/PostMouse/Binaries/Win64/Mods/PostmouseAccess/settings.txt"
+      },
+      "prompt": "Which keyboard do you have? You can also change this in the mod's settings in the game (press o).",
+      "default": "keep",
+      "choices": [
+        {
+          "value": "keep",
+          "label": "Keep what you use now"
+        },
+        {
+          "value": "full",
+          "label": "Full keyboard: Page Down and Page Up go through what's around you"
+        },
+        {
+          "value": "small",
+          "label": "Small keyboard: period and comma go through what's around you, for keyboards without Page Up and Page Down"
+        }
+      ]
+    },
+    {
+      "step": "extract-archive",
+      "routes": [
+        {
+          "from": "PostMouse/**",
+          "to": "${gameDir}/PostMouse"
+        },
+        {
+          "from": "PostmouseAccess-README.md",
+          "to": "${gameDir}/PostmouseAccess-README.md"
+        },
+        {
+          "from": "PostmouseAccess-CHANGELOG.md",
+          "to": "${gameDir}/PostmouseAccess-CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "step": "edit-json",
+      "when": {
+        "var": {
+          "keyboard": "full"
+        }
+      },
+      "file": "${gameDir}/PostMouse/Binaries/Win64/Mods/PostmouseAccess/installer.json",
+      "createIfMissing": true,
+      "ops": [
+        {
+          "op": "set",
+          "path": "keyboard",
+          "value": "full"
+        }
+      ]
+    },
+    {
+      "step": "edit-json",
+      "when": {
+        "var": {
+          "keyboard": "small"
+        }
+      },
+      "file": "${gameDir}/PostMouse/Binaries/Win64/Mods/PostmouseAccess/installer.json",
+      "createIfMissing": true,
+      "ops": [
+        {
+          "op": "set",
+          "path": "keyboard",
+          "value": "small"
+        }
+      ]
+    },
+    {
+      "step": "edit-json",
+      "when": {
+        "var": {
+          "keyboardAgain": "full"
+        }
+      },
+      "file": "${gameDir}/PostMouse/Binaries/Win64/Mods/PostmouseAccess/installer.json",
+      "createIfMissing": true,
+      "ops": [
+        {
+          "op": "set",
+          "path": "keyboard",
+          "value": "full"
+        }
+      ]
+    },
+    {
+      "step": "edit-json",
+      "when": {
+        "var": {
+          "keyboardAgain": "small"
+        }
+      },
+      "file": "${gameDir}/PostMouse/Binaries/Win64/Mods/PostmouseAccess/installer.json",
+      "createIfMissing": true,
+      "ops": [
+        {
+          "op": "set",
+          "path": "keyboard",
+          "value": "small"
+        }
+      ]
+    },
+    {
+      "step": "expect",
+      "checks": [
+        {
+          "fileExists": "${gameDir}/PostMouse/Binaries/Win64/Mods/PostmouseAccess/Scripts/main.lua",
+          "message": "The download didn't contain the mod (no main.lua)."
+        },
+        {
+          "fileExists": "${gameDir}/PostMouse/Binaries/Win64/Mods/PostmouseAccess/bin/prism.dll",
+          "message": "The download didn't contain the speech library (no prism.dll)."
+        },
+        {
+          "fileExists": "${gameDir}/PostMouse/Binaries/Win64/dwmapi.dll",
+          "message": "The download didn't contain the mod loader (no dwmapi.dll)."
+        }
+      ]
+    }
+  ],
+  "uninstall": [
+    {
+      "step": "delete-files",
+      "paths": [
+        "${gameDir}/PostMouse/Binaries/Win64/UE4SS.log"
+      ]
+    }
+  ],
+  "userData": [
+    "${gameDir}/PostMouse/Binaries/Win64/Mods/PostmouseAccess/settings.txt"
+  ],
+  "packaging": {
+    "artifacts": [
+      {
+        "file": "../dist/PostmouseAccess.zip"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "manifestVersion": 1,
+  "kind": "game",
+  "id": "postmouse",
+  "name": "Postmouse",
+  "detect": {
+    "steam": {
+      "appId": 2273550,
+      "dirName": "Postmouse"
+    },
+    "markers": [
+      "PostMouse.exe"
+    ]
+  },
+  "userData": {
+    "windows": "${localAppData}/PostMouse"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mode": "single-mod",
+  "mod": "postmouse-access",
+  "title": "Postmouse Access Installer",
+  "registries": [
+    "github:shaysters/postmouse-access"
+  ],
+  "lockRegistries": true
+}
