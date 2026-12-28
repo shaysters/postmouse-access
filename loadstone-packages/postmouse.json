@@ -8,6 +8,10 @@
       "appId": 2273550,
       "dirName": "Postmouse"
     },
+    "standalone": {
+      "searchDownloads": true,
+      "searchStores": true
+    },
     "markers": [
       "PostMouse.exe"
     ]

@@ -18,7 +18,7 @@ You can play the whole story, from the post office to the ending, and there's a 
 
 1. Close Postmouse if it's running.
 2. Download **PostmouseAccessInstaller.exe** from the [latest release](https://github.com/shaysters/postmouse-access/releases/latest).
-3. Run it. It finds your Steam copy of Postmouse by itself. If it can't, use the Browse button next to the game folder and choose the folder that contains `PostMouse.exe`.
+3. Run it. It finds Postmouse by itself, from Steam, the itch app, Epic, GOG, the Xbox app or another store, and also if you unpacked it in your Downloads, Desktop or Documents folder or in a folder called Games. If it can't, use the Browse button next to the game folder and choose the folder that contains `PostMouse.exe`.
 4. Choose **Install**. The installer asks which keyboard you have: **Full keyboard**, or **Small keyboard** if yours has no Page Up and Page Down (see [Small keyboards](#small-keyboards)). It also installs UE4SS, the mod loader the mod needs.
 5. Start Postmouse from Steam as usual. You hear "Postmouse Access loaded", with its version, within a few seconds, then a description of the splash screen, then the main menu.
 

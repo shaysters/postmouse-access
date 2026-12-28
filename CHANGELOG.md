@@ -1,5 +1,9 @@
 # Changelog
 
+## Installer update, 2026-12-28
+
+- The installer now finds the game by itself from any store: Steam, the itch app, Epic, GOG, the Xbox app and others, and copies unpacked in Downloads, Desktop, Documents or a folder called Games. If you already have the installer, it offers to update itself the next time you run it. The mod itself hasn't changed.
+
 ## 0.9.1
 
 - At the far end of the crane bridge, answering no to "Head back to the post office?" could leave the e key dead for talking to anyone, Pablo too, until you continued the game from the menu. That's fixed.
