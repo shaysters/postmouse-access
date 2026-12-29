@@ -46,23 +46,32 @@ The game's own keys still work: w, a, s and d to move, space to jump, left shift
 
 | Keyboard | Where | What it does |
 |---|---|---|
-| Up and Down (or w and s) | Menus | Move between items. |
-| Left and Right (or a and d) | Menus | Move between items side by side, such as Yes and No. |
-| Left and Right | Settings, on a drop-down | Change the value. Choose Apply afterwards. |
-| Left and Right | Settings, on a slider | Change the value. |
+| Up, or w | Menus | Previous item. |
+| Down, or s | Menus | Next item. |
+| Left, or a | Menus | The item to the left, where items are side by side, such as Yes and No. |
+| Right, or d | Menus | The item to the right. |
+| Left | Settings, on a drop-down | Previous value. Choose Apply afterwards. |
+| Right | Settings, on a drop-down | Next value. Choose Apply afterwards. |
+| Left | Settings, on a slider | Lower the value. |
+| Right | Settings, on a slider | Raise the value. |
 | Enter, Space or e | Menus | Select. |
 | Escape or Backspace | Menus | Go back. |
 | e | Dialogue | Next line. |
 | r | Menus and dialogue | Repeat the focused item or the current line. |
-| Page Down and Page Up | Playing | Next and previous thing in the scanner, nearest first. |
-| Ctrl+Page Down and Ctrl+Page Up, or ] and [ | Playing | Next and previous scanner category: everything, people, stamps, objects, goals. |
+| Page Down | Playing | Next thing in the scanner, nearest first. |
+| Page Up | Playing | Previous thing in the scanner. |
+| Ctrl+Page Down | Playing | Next scanner category: everything, people, stamps, objects, goals. |
+| Ctrl+Page Up | Playing | Previous scanner category. |
+| ] (right bracket) | Playing | Next scanner category, the same as Ctrl+Page Down. |
+| [ (left bracket) | Playing | Previous scanner category, the same as Ctrl+Page Up. |
 | r | Playing | Say the selected scanner item again, with fresh distance and direction. |
 | / (slash) | Playing | Turn to face the selected thing. Movement follows the camera, so hold w to walk towards it. |
 | g | Playing | Guide to the selected scanner item, or turn the guide off. |
 | Shift+g | Playing | Auto-walk: Postmouse walks to the selected thing by himself. Any walking or turning key stops it. |
 | / (slash) | Guide on | Face the next point on the route. |
 | r | Guide on | How far the next point is, which way, and what comes after it. |
-| Left and Right | Playing | Turn 45 degrees and say the compass direction. |
+| Left | Playing | Turn 45 degrees left and say the compass direction. |
+| Right | Playing | Turn 45 degrees right and say the compass direction. |
 | Down | Playing | Turn round. |
 | Up | Playing | Say which way you're facing. |
 | z | Playing | Where am I: your facing and the nearest person. |
@@ -79,7 +88,8 @@ The only mod keys off the main part of the keyboard, apart from the arrows, are 
 
 - . (period): next thing.
 - , (comma): previous thing.
-- ] and [ (right and left square bracket): next and previous category.
+- ] (right bracket): next category.
+- [ (left bracket): previous category.
 
 Both sets of keys always work. The choice in the installer, or the setting **Keyboard**, only decides which keys the mod's tips and hints name. The last choice you make counts, wherever you make it.
 
@@ -129,8 +139,10 @@ Use the keyboard or the controller, whichever you like. The mod notices which yo
 | B | Circle | Hearing sense; in menus, back (the game's own). |
 | LT or LB | L2 or L1 | Walk slowly (the game's own). |
 | RT or RB | R2 or R1 | Sprint (the game's own). In the chase, RT counts like Shift for the running help. |
-| D-pad right and left | D-pad right and left | Next and previous thing in the scanner. |
-| LT plus d-pad right and left | L2 plus d-pad right and left | Next and previous scanner category. |
+| D-pad right | D-pad right | Next thing in the scanner. |
+| D-pad left | D-pad left | Previous thing in the scanner. |
+| LT plus d-pad right | L2 plus d-pad right | Next scanner category. |
+| LT plus d-pad left | L2 plus d-pad left | Previous scanner category. |
 | D-pad up | D-pad up | Guide to the selected thing, or turn the guide off. |
 | LT plus right stick button | L2 plus R3 | Auto-walk on or off. Moving the stick stops it too. |
 | LT plus d-pad up | L2 plus d-pad up | Face the selected thing, or with the guide on, its next point. |
@@ -139,11 +151,13 @@ Use the keyboard or the controller, whichever you like. The mod notices which yo
 | Left stick button | L3 | A hint; press again for more. In menus and conversations: repeat. |
 | LT plus left stick button | L2 plus L3 | Your task. |
 | LT plus B | L2 plus Circle | Where your goal is, and whether it's in sight. |
-| LT plus LB and LT plus RB | L2 plus L1 and L2 plus R1 | Turn 45 degrees left and right. |
+| LT plus LB | L2 plus L1 | Turn 45 degrees left. |
+| LT plus RB | L2 plus R1 | Turn 45 degrees right. |
 | LT plus RT | L2 plus R2 | Turn round. |
 | View | Create or Share | The mod's settings. In the list, the d-pad moves and changes values; View or B closes it. |
 | LT plus View | L2 plus Create or Share | Back to the last safe spot. |
-| LB and RB | L1 and R1 | In menus, on a drop-down: change the value. |
+| LB | L1 | In menus, on a drop-down: previous value. |
+| RB | R1 | In menus, on a drop-down: next value. |
 | Right stick button | R3 | Describe what's here: the stamp you've opened, the cutscene, the character you can talk to, or the place you're in. |
 
 In menus and conversations the d-pad works the game's own choices, so the mod's d-pad actions are off there. In a cutscene, View skips it (the game's own), so the mod leaves View alone until the cutscene is over.
@@ -154,8 +168,10 @@ A PlayStation controller through Steam looks like an Xbox one to the game, so th
 
 Press o while playing to open the mod's settings, a list in the game.
 
-- Up and Down: go through it.
-- Left and Right: change the value.
+- Up: previous setting.
+- Down: next setting.
+- Left: previous value.
+- Right: next value.
 - o: close it.
 
 Changes count at once and are kept.
