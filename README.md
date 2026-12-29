@@ -185,6 +185,8 @@ The installer is built with [Loadstone](https://github.com/bradjrenshaw/loadston
 
 Postmouse is made by Critters Collective and published by The Animation Workshop. This mod isn't affiliated with or endorsed by them.
 
+The mod is under the [MIT license](https://github.com/shaysters/postmouse-access/blob/main/LICENSE): you may use, change and share it, as long as the copyright notice and the license stay with it. Parts made by other people, such as Prism, keep their own licenses.
+
 ## For developers
 
 Build instructions and how the mod works are in [DEVELOPING.md](https://github.com/shaysters/postmouse-access/blob/main/DEVELOPING.md).
