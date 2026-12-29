@@ -75,7 +75,13 @@ The game's own keys still work: w, a, s and d to move, space to jump, left shift
 
 ### Small keyboards
 
-The only mod keys off the main part of the keyboard, apart from the arrows, are Page Down and Page Up. Without them, use . (period) and , (comma) for the next and previous thing in the scanner, and ] and [ for its category. Both sets of keys always work. The choice in the installer, or the setting **Keyboard**, only decides which keys the mod's tips and hints name. The last choice you make counts, wherever you make it.
+The only mod keys off the main part of the keyboard, apart from the arrows, are Page Down and Page Up. Without them, use these in the scanner:
+
+- . (period): next thing.
+- , (comma): previous thing.
+- ] and [ (right and left square bracket): next and previous category.
+
+Both sets of keys always work. The choice in the installer, or the setting **Keyboard**, only decides which keys the mod's tips and hints name. The last choice you make counts, wherever you make it.
 
 Notes:
 
@@ -146,7 +152,13 @@ A PlayStation controller through Steam looks like an Xbox one to the game, so th
 
 ## Settings
 
-Press o while playing to open the mod's settings, a list in the game. Up and Down go through it, Left and Right change the value, and o closes it. Changes count at once and are kept.
+Press o while playing to open the mod's settings, a list in the game.
+
+- Up and Down: go through it.
+- Left and Right: change the value.
+- o: close it.
+
+Changes count at once and are kept.
 
 - The cat's speed in the chase: 40 to 100 percent of the game's own speed. The mod starts with 60.
 - Running help in the chase: on or off. Off, you steer and jump yourself.
